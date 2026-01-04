@@ -1,0 +1,386 @@
+/* --- GOOGLE FONTS --- */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Lora:wght@400;700&family=Pinyon+Script&display=swap');
+
+/* --- ROOT VARIABLES --- */
+:root {
+  --cream: #F6F1EB;
+  --brown: #5A4634;
+  --burgundy: #7A2E3A;
+}
+
+/* --- GENERAL SETUP --- */
+* {
+  box-sizing: border-box;
+}
+
+html { 
+  scroll-behavior: smooth; 
+}
+
+body {
+  margin: 0;
+  font-family: 'Lora', serif;
+  background-color: var(--cream);
+  color: var(--brown);
+  overflow-x: hidden;
+}
+
+/* --- HEADER --- */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--brown);
+  background-color: var(--cream);
+  z-index: 1000;
+}
+
+.logo {
+  font-family: 'Pinyon Script', cursive;
+  font-size: 34px;
+  text-decoration: none;
+  color: var(--brown);
+}
+
+.menu-btn {
+  cursor: pointer;
+  font-size: 16px;
+  background: none;
+  border: none;
+  color: var(--brown);
+  padding: 6px 18px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  font-family: 'Lora', serif; /* Konsisten */
+  text-transform: uppercase;
+}
+
+/* HOVER MENU HEADER */
+.menu-btn:hover {
+  color: var(--burgundy);
+}
+
+.menu-btn:active {
+  box-shadow: 0 0 0 3px rgba(122, 46, 58, 0.4);
+  transform: scale(0.96);
+}
+
+/* --- MENU OVERLAY --- */
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--cream);
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  gap: 24px;
+}
+
+.menu-header {
+  width: 200px;
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: 'Pinyon Script', cursive;
+  font-size: 28px;
+  color: var(--brown);
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--brown);
+}
+
+.menu-overlay a {
+  font-size: 24px;
+  margin: 5px 0;
+  text-decoration: none;
+  color: var(--burgundy);
+  font-family: 'Cinzel Decorative', serif;
+  padding-bottom: 12px;
+  width: 200px;
+  text-align: center;
+  border-bottom: 1px solid var(--brown);
+  transition: 0.3s;
+}
+
+.menu-overlay a:hover {
+  opacity: 0.6;
+}
+
+.menu-overlay a:last-of-type {
+  border-bottom: none;
+}
+
+.menu-footer-line {
+  width: 200px;
+  height: 1px;
+  background-color: var(--brown);
+  margin: 24px 0;
+}
+
+.menu-close {
+  cursor: pointer;
+  color: var(--brown);
+  font-family: 'Lora', serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+/* HOVER CLOSE */
+.menu-close:hover {
+  color: var(--burgundy);
+}
+
+/* --- SECTIONS GENERAL --- */
+section {
+  padding: 100px 10%;
+}
+
+.home-section { 
+  padding: 120px 10%; 
+  text-align: center; 
+}
+
+/* --- HERO HOME --- */
+.hero-burgundy {
+  background-color: var(--burgundy);
+  min-height: 100vh;
+  padding-top: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--cream);
+}
+
+.hero-image {
+  width: 260px;
+  margin-bottom: 24px;
+}
+
+.hero-image img {
+  width: 100%;
+  display: block;
+}
+
+.hero-tagline {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  text-align: center;
+  opacity: 0.9;
+}
+
+/* --- DREAMY TRANSITION (The Curve Design) --- */
+.dreamy-intro-container {
+  background-color: var(--cream); 
+  border-radius: 500px 500px 0 0; 
+  padding: 120px 10% 80px; 
+  text-align: center;
+  margin-top: -80px;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.portrait-curve-img {
+  width: 320px; 
+  height: 450px; 
+  margin: 0 auto 40px; 
+  border-radius: 200px 200px 0 0; 
+  overflow: hidden; 
+  border: 1px solid var(--burgundy);
+}
+
+.portrait-curve-img img {
+  width: 100%; 
+  height: 100%; 
+  object-fit: cover;
+  display: block;
+}
+
+/* --- BUTTONS & HOVER LOGIC --- */
+.btn-capsule {
+  display: inline-block;
+  border-radius: 50px; 
+  padding: 14px 40px;
+  text-decoration: none !important;
+  font-family: 'Lora', serif;
+  font-size: 13px;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+/* 1. Tombol di Latar Cream (Intro & Services & Contact) */
+.dreamy-intro-container .btn-capsule,
+#services-section .btn-capsule,
+#contact-section .btn-capsule {
+  color: var(--burgundy);
+  border: 1px solid var(--burgundy);
+}
+
+.dreamy-intro-container .btn-capsule:hover,
+#services-section .btn-capsule:hover,
+#contact-section .btn-capsule:hover {
+  background-color: var(--burgundy);
+  color: var(--cream);
+}
+
+/* 2. Tombol di Latar Burgundy (About Section - Read Our Full Story) */
+#about-section .btn-capsule {
+  color: var(--cream) !important;
+  border: 1px solid var(--cream) !important;
+}
+
+#about-section .btn-capsule:hover {
+  background-color: var(--cream) !important;
+  color: var(--burgundy) !important; /* Paksa jadi Burgundy saat hover */
+}
+
+/* --- SERVICES GRID (HOME - EXPLORE OUR BOUQUETS) --- */
+.mini-services-grid { 
+  display: grid; /* Ganti dari flex ke grid supaya lebih stabil */
+  grid-template-columns: repeat(4, 1fr); /* KUNCI: Menjadi 4 kolom sejajar */
+  gap: 20px; 
+  margin: 40px 0; 
+  width: 100%;
+}
+
+.service-card {
+  padding: 15px; /* Spasi antara gambar dan bingkai */
+  border: 1px solid var(--burgundy); 
+  border-radius: 150px 150px 0 0; /* Lengkungan elegan di atas */
+  background-color: var(--cream);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5-px); /* Efek melayang sedikit saat di-hover */
+}
+
+/* Mengatur Gambar di dalam Kartu */
+.service-card img {
+  width: 100%;
+  height: 250px; /* Atur tinggi gambar agar seragam */
+  object-fit: cover;
+  border-radius: 135px 135px 0 0; /* Mengikuti lengkungan frame */
+  margin-bottom: 15px;
+}
+
+/* Mengatur Teks Judul Bouquet di bawah gambar */
+.service-card span {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 13px;
+  color: var(--burgundy);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* --- SERVICES LIST --- */
+.list-item {
+  display: flex;
+  align-items: center;
+  padding: 30px 0;
+  border-bottom: 1px solid var(--brown);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.list-item:hover {
+  padding-left: 20px;
+  color: var(--burgundy);
+}
+
+.list-item .number {
+  font-size: 18px;
+  margin-right: 40px;
+}
+
+.list-item .title {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 28px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* --- DETAIL AREA --- */
+.detail-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  margin-top: 50px;
+  animation: fadeIn 0.6s ease;
+}
+
+.detail-image {
+  padding: 15px;
+  border: 1px solid var(--burgundy);
+  display: inline-block;
+  background-color: var(--cream);
+}
+
+.detail-image img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 4px; 
+}
+
+.detail-text h3 {
+  font-family: 'Pinyon Script', cursive;
+  font-size: 42px;
+  color: var(--burgundy);
+}
+
+/* --- FOOTER --- */
+footer {
+  border-top: 1px solid var(--brown);
+  padding: 60px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--cream);
+}
+
+footer a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--brown);
+  font-size: 14px;
+}
+
+/* --- ANIMATIONS --- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Container khusus untuk menampung dua gambar */
+.detail-images-wrapper {
+  display: flex;
+  gap: 15px; /* Jarak antar bingkai foto */
+  justify-content: center;
+}
+
+/* Mengatur ukuran gambar agar tidak terlalu raksasa saat berdua */
+.detail-images-wrapper .detail-image {
+  flex: 1; /* Membuat kedua gambar punya lebar yang sama */
+  max-width: 250px; /* Batas lebar maksimal biar tetap estetik */
+}
+
+/* Memastikan tinggi gambar tetap konsisten */
+.detail-images-wrapper .detail-image img {
+  height: 350px; /* Lebih pendek sedikit dari gambar tunggal agar proporsional */
+  object-fit: cover;
+}

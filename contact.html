@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact – Serène Petal</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="home.html">Serène Petal</a>
+  <button class="menu-btn" onclick="openMenu()">Menu</button>
+</header>
+
+<div class="menu-overlay" id="menu">
+  <div class="menu-header"><span>Serène Petal</span></div>
+  <a href="home.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="contact.html">Contact</a>
+  <div class="menu-footer-line"></div>
+  <div class="menu-close" onclick="closeMenu()">Close</div>
+</div>
+
+<section>
+  <h2>Get in Touch</h2>
+  <p>We’d love to hear from you. Whether you have a question or a custom request, feel free to reach out.</p>
+
+  <p><strong>WhatsApp:</strong> +62 8xxx xxxx</p>
+  <p><strong>Email:</strong> hello@serenepetals.com</p>
+  <p><strong>Instagram:</strong> @serenepetals</p>
+
+  <p><strong>Service Area:</strong> Based in Bali, serving orders within the surrounding area.</p>
+</section>
+
+<footer>
+  <p>© 2025 Serène Petal</p>
+  <div>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</footer>
+
+<script>
+function openMenu(){document.getElementById('menu').style.display='flex'}
+function closeMenu(){document.getElementById('menu').style.display='none'}
+</script>
+
+</body>
+</html>

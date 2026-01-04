@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services – Serène Petal</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="home.html">Serène Petal</a>
+  <button class="menu-btn" onclick="openMenu()">Menu</button>
+</header>
+
+<div class="menu-overlay" id="menu">
+  <div class="menu-header"><span>Serène Petal</span></div>
+  <a href="home.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="contact.html">Contact</a>
+  <div class="menu-footer-line"></div>
+  <div class="menu-close" onclick="closeMenu()">Close</div>
+</div>
+
+<section style="text-align: center; padding-top: 180px;">
+  <h2 style="font-family: 'Cinzel Decorative', serif; font-size: 32px;">Explore Our Bouquets</h2>
+  <p>We offer a curated selection of handcrafted bouquets designed for different moments and emotions.</p>
+</section>
+
+<section id="bouquet-list-section">
+  <div class="list-container">
+    <div class="list-item" data-target="graduation">
+      <span class="number">01</span>
+      <span class="title">Graduation Bouquet</span>
+    </div>
+    <div class="list-item" data-target="birthday">
+      <span class="number">02</span>
+      <span class="title">Birthday Bouquet</span>
+    </div>
+    <div class="list-item" data-target="anniversary">
+      <span class="number">03</span>
+      <span class="title">Anniversary Bouquet</span>
+    </div>
+    <div class="list-item" data-target="custom">
+      <span class="number">04</span>
+      <span class="title">Custom & Personal Orders</span>
+    </div>
+  </div>
+</section>
+
+<section id="bouquet-detail-area">
+  
+  <div class="bouquet-detail" id="graduation" style="display: none;">
+    <div class="detail-container">
+      <div class="detail-text">
+        <h3>Graduation Bouquet</h3>
+        <p>Created to celebrate growth, effort, and new beginnings.</p>
+        <p>A gentle reminder that every step you’ve taken matters.</p>
+        <p class="price">Price: Starting from IDR 75.000</p>
+      </div>
+      <div class="detail-image">
+        <img src="img/graduation_bouqet.jpg" alt="Graduation">
+      </div>
+    </div>
+  </div>
+
+  <div class="bouquet-detail" id="birthday" style="display: none;">
+    <div class="detail-container reversed">
+      <div class="detail-image">
+        <img src="img/birthday_bouqet.jpg" alt="Birthday">
+      </div>
+      <div class="detail-text">
+        <h3>Birthday Bouquet</h3>
+        <p>Designed to express warmth, joy, and appreciation.</p>
+        <p>Perfect for reminding someone how loved they are.</p>
+        <p class="price">Price: Starting from IDR 65.000</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="bouquet-detail" id="anniversary" style="display: none;">
+    <div class="detail-container">
+      <div class="detail-text">
+        <h3>Anniversary Bouquet</h3>
+        <p>Thoughtfully arranged to honor shared moments and lasting connections.</p>
+        <p>Because love deserves to be celebrated with care.</p>
+        <p class="price">Price: Starting from IDR 90.000</p>
+      </div>
+      <div class="detail-image">
+        <img src="img/anniversary_bouqet.jpg" alt="Anniversary">
+      </div>
+    </div>
+  </div>
+
+<div class="bouquet-detail" id="custom" style="display: none;">
+  <div class="detail-container">
+    <div class="detail-text">
+      <h3>Custom & Personal Orders</h3>
+      <p>We offer custom arrangements tailored to your ideas, colors, and special occasions.</p>
+      <p>Each bouquet is made with care to reflect what you want to express.</p>
+      <p class="price">Price: Price may vary based on customization</p>
+    </div>
+    
+    <div class="detail-images-wrapper">
+      <div class="detail-image">
+        <img src="img/custom1.jpg" alt="Custom 1">
+      </div>
+      <div class="detail-image">
+        <img src="img/custom_2.jpg" alt="Custom 2">
+      </div>
+    </div>
+  </div>
+</div>
+
+</section>
+
+<section id="get-in-touch" style="text-align: center; padding: 100px 120px; background-color: var(--cream);">
+  <h2 style="font-family: 'Pinyon Script', cursive; font-size: 48px; margin-bottom: 20px;">Start Your Floral Journey</h2>
+  <p style="margin-bottom: 40px;">Ready to pick your perfect bouquet? Contact us via WhatsApp or visit our studio.</p>
+  <a href="contact.html" class="btn-primary">Contact Information</a>
+</section>
+
+<script src="jss/services.js"></script>
+</body>
+</html>

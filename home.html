@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Serène Petal</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="home.html">Serène Petal</a>
+  <button class="menu-btn" onclick="openMenu()">Menu</button>
+</header>
+
+<div class="menu-overlay" id="menu">
+  <div class="menu-header"><span>Serène Petal</span></div>
+  <a href="home.html" onclick="closeMenu()">Home</a>
+  <a href="#about-section" onclick="closeMenu()">About</a>
+  <a href="#services-section" onclick="closeMenu()">Services</a>
+  <a href="#contact-section" onclick="closeMenu()">Contact</a>
+  <div class="menu-footer-line"></div>
+  <div class="menu-close" onclick="closeMenu()">Close</div>
+</div>
+
+<section class="hero-burgundy">
+  <div class="hero-image">
+    <img src="img/gambar_bunga_home1.jpg" alt="Hero Flower">
+  </div> 
+  <div class="hero-tagline">WHERE EVERY PETAL SPEAKS WITH LOVE</div>
+</section>
+
+<section style="background-color: var(--burgundy);">
+  <div class="dreamy-intro-container">
+    <div class="portrait-curve-img">
+       <img src="img/behind.png" alt="Bloom">
+    </div>
+    <h2 style="font-family: 'Pinyon Script', cursive; font-size: 48px; color: var(--burgundy); margin-bottom: 20px;">Serène Petal</h2>
+    <p style="font-family: 'Lora', serif; color: var(--burgundy); max-width: 550px; margin: 0 auto 35px; line-height: 1.8; font-size: 14px; text-transform: uppercase; letter-spacing: 1px;">
+      At Serène Petal, we believe that flowers are more than just arrangements. They are quiet messages of care, appreciation, and love.
+    </p>
+    <a href="#services-section" class="btn-capsule">VIEW OUR BOUQUETS</a>
+  </div>
+</section>
+
+<section id="about-section" class="home-section" style="background-color: var(--burgundy); color: var(--cream);">
+  <h2 style="font-family: 'Pinyon Script', cursive; font-size: 56px; margin-bottom: 20px;">Behind the Blooms</h2>
+  <p style="max-width: 750px; margin: 0 auto 30px; line-height: 2; opacity: 0.9;">
+    Founded with love and arranged by a designer who values intention, simplicity, and emotional connection. 
+    Serène Petal is a small creative studio specializing in handcrafted flower bouquets.
+  </p>
+  <a href="about.html" class="btn-capsule" style="color: var(--cream); border-color: var(--cream);">READ OUR FULL STORY</a>
+</section>
+
+<section class="home-section" id="services-section">
+  <h2 style="font-family: 'Cinzel Decorative', cursive; font-size: 28px; color: var(--brown); margin-bottom: 15px;">Explore Our Bouqets</h2>
+  <div class="mini-services-grid">
+    
+    <div class="service-card">
+      <img src="img/sunflower.jpg" alt="Bouquet 1">
+      <span>Misty Sunflower</span>
+    </div>
+
+    <div class="service-card">
+      <img src="img/peony .jpg" alt="Bouquet 2">
+      <span>Velvet Peony</span>
+    </div>
+
+    <div class="service-card">
+      <img src="img/rose.jpg" alt="Bouquet 3">
+      <span>Dear Rose</span>
+    </div>
+
+    <div class="service-card">
+      <img src="img/lily.jpg" alt="Bouquet 4">
+      <span>Heritage Lily</span>
+    </div>
+
+  </div>
+
+  <a href="services.html" class="btn-capsule">CLICK HERE</a>
+</section>
+
+<section id="contact-section" class="home-section" style="background-color: #fff;">
+  <h2 style="font-family: 'Ci nzel Decorative', serif; color: var(--burgundy);">Get In Touch</h2>
+  <p style="margin-bottom: 40px;">Ready to pick your perfect bouquet? Begin your order here.</p>
+  <a href="contact.html" class="btn-capsule">MORE CONTACT INFO</a>
+</section>
+
+<footer>
+  <p>© 2025 Serène Petal</p>
+  <div>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</footer>
+
+<script>
+function openMenu() { document.getElementById('menu').style.display = 'flex'; }
+function closeMenu() { document.getElementById('menu').style.display = 'none'; }
+</script>
+
+</body>
+</html>

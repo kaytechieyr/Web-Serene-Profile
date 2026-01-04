@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About – Serène Petal</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="home.html">Serène Petal</a>
+  <button class="menu-btn" onclick="openMenu()">Menu</button>
+</header>
+
+<div class="menu-overlay" id="menu">
+  <div class="menu-header"><span>Serène Petal</span></div>
+  <a href="home.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="contact.html">Contact</a>
+  <div class="menu-footer-line"></div>
+  <div class="menu-close" onclick="closeMenu()">Close</div>
+</div>
+
+<section id="founded">
+  <h2>Behind the Blooms</h2>
+
+  <p>
+    Founded with love and arranged by a designer who values intention,
+    simplicity, and emotional connection in every creation,
+    Serène Petal is a small creative studio specializing in handcrafted flower bouquets.
+  </p>
+
+  <p>
+    Each piece is thoughtfully designed to celebrate moments that matter,
+    from quiet milestones to joyful celebrations.
+  </p>
+
+  <p>
+    Behind the blooms lies a belief that flowers are more than decoration.
+    They are gentle expressions of care, reminders that emotions deserve to be seen,
+    and that every moment — big or small — is worth celebrating.
+  </p>
+</section>
+
+<footer>
+  <p>© 2025 Serène Petal</p>
+  <div>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</footer>
+
+<script>
+function openMenu(){document.getElementById('menu').style.display='flex'}
+function closeMenu(){document.getElementById('menu').style.display='none'}
+</script>
+
+</body>
+</html>
